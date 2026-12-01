@@ -3,5 +3,5 @@
   "versionName": "1.1.10",
   "apkUrl": "https://github.com/jwlerch78/dashie-ha/releases/download/apk-v1.1.10/Dashie-sideload.apk",
   "sha256": "8440ed28e47e65578df3689413df9ec6f6e1229425e3e8247490e8ec80a9a4e6",
-  "notify": false
+  "notify": true
 }
