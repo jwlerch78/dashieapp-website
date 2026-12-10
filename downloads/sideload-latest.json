@@ -1,7 +1,7 @@
 {
-  "versionCode": 525,
-  "versionName": "1.1.11",
-  "apkUrl": "https://github.com/jwlerch78/dashie-ha/releases/download/apk-v1.1.11/Dashie-sideload.apk",
-  "sha256": "55ea852b5a2169cc3ce90c3553027dece4c2633380e0d60b49c70c7e3fa7f9ee",
+  "versionCode": 536,
+  "versionName": "1.1.12",
+  "apkUrl": "https://github.com/jwlerch78/dashie-ha/releases/download/apk-v1.1.12/Dashie-sideload.apk",
+  "sha256": "42b416999654ae64224da52e161b476cd323d653f6a1f7d9541342b1fc524714",
   "notify": true
 }
